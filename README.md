@@ -333,3 +333,36 @@ Through this project, we practiced:
 ---
 
 *Developed as an Operating Systems academic project using Bash Shell Scripting and Linux text-processing utilities.*
+## Project Screenshots
+
+This section demonstrates the implementation, execution, testing, and output of the Log Analysis Pipeline.
+
+### 1. Project Structure
+![Project Structure](docs/screenshot/all%20doc.jpeg)
+
+### 2. Sample Access Log
+![Sample Access Log](docs/screenshot/Sample%20web%20server%20access%20log%20containing%20client%20IPs%2C%20HTTP%20status%20codes%20and%20response%20times..jpeg)
+
+### 3. Log Validation
+![Log Validation](docs/screenshot/Validation%20of%20access%20log%20entries%20using%20sed%20and%20grep.jpeg)
+
+### 4. Top IP Address Analysis
+![Top IP Analysis](docs/screenshot/-%20Top%20IP%20addresses%20identified%20using%20Bash%2C%20awk%2C%20sort%20and%20uniq..jpeg)
+
+### 5. HTTP Error Analysis
+![HTTP Error Analysis](docs/screenshot/HTTP%20status-code%20analysis%20and%20overall%20error-rate%20calculation..jpeg)
+
+### 6. Response Time Distribution
+![Response Time Analysis](docs/screenshot/Distribution%20of%20web%20requests%20based%20on%20server%20response%20time..jpeg)
+
+### 7. Generated CSV Reports
+![CSV Reports](docs/screenshot/Generated%20CSV%20summaries%20for%20IP%20activity%2C%20HTTP%20errors%20and%20response-time%20distribution..jpeg)
+
+### 8. Combined Final Report
+![Final Report](docs/screenshot/Consolidated%20CSV%20report%20combining%20IP%20activity%2C%20HTTP%20error%20statistics%20and%20response-time%20analysis..jpeg)
+
+### 9. Error Handling
+![Error Handling](docs/screenshot/Error%20handling%20test%20demonstrating%20detection%20of%20invalid%20log%20entries..jpeg)
+
+### 10. Complete Pipeline Execution
+![Complete Pipeline](docs/screenshot/Complete%20execution%20of%20the%20Log%20Analysis%20Pipeline%20using%20the%20master%20Bash%20script..jpeg)
