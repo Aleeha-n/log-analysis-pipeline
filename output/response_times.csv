@@ -1,0 +1,5 @@
+Response Time Category,Request Count
+Fast (0-200 ms),8
+Moderate (201-500 ms),3
+Slow (501-1000 ms),3
+Very Slow (>1000 ms),1

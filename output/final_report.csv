@@ -1,0 +1,17 @@
+Report Type,Metric,Value
+Top IPs,192.168.1.10,4
+Top IPs,192.168.1.12,3
+Top IPs,192.168.1.11,3
+Top IPs,192.168.1.14,2
+Top IPs,192.168.1.13,2
+Top IPs,192.168.1.15,1
+HTTP Errors,Total Requests,15
+HTTP Errors,Successful Requests,9
+HTTP Errors,Client Errors (4xx),4
+HTTP Errors,Server Errors (5xx),2
+HTTP Errors,Total Errors,6
+HTTP Errors,Error Rate,40.00%
+Response Time,Fast (0-200 ms),8
+Response Time,Moderate (201-500 ms),3
+Response Time,Slow (501-1000 ms),3
+Response Time,Very Slow (>1000 ms),1
